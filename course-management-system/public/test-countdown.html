@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Countdown Timer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .countdown-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            margin: 20px auto;
+            max-width: 400px;
+        }
+        #countdown {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #00ff88;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="countdown-container">
+        <h1>Test Countdown Timer</h1>
+        <div class="info">Sisa waktu promo:</div>
+        <div id="countdown">04:00:00</div>
+        <div class="info">Timer akan reset otomatis ketika mencapai 00:00:00</div>
+    </div>
+
+    <script>
+        // Countdown timer dengan reset otomatis
+        let countdownInterval;
+        let remainingTime = 4 * 60 * 60; // 4 jam dalam detik (14400 detik)
+        
+        function updateCountdown() {
+            const hours = Math.floor(remainingTime / 3600);
+            const minutes = Math.floor((remainingTime % 3600) / 60);
+            const seconds = remainingTime % 60;
+            
+            const countdownElement = document.getElementById('countdown');
+            if (countdownElement) {
+                countdownElement.textContent = 
+                    `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            }
+            
+            // Jika countdown mencapai 0, reset ke 4 jam lagi
+            if (remainingTime <= 0) {
+                remainingTime = 4 * 60 * 60; // Reset ke 4 jam
+                console.log('Countdown reset ke 4 jam!');
+            } else {
+                remainingTime--; // Kurangi 1 detik
+            }
+        }
+        
+        // Mulai countdown timer
+        function startCountdown() {
+            // Hapus interval yang ada jika ada
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+            }
+            
+            // Update countdown setiap detik
+            countdownInterval = setInterval(updateCountdown, 1000);
+            updateCountdown(); // Initial call
+        }
+        
+        // Mulai countdown ketika halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            startCountdown();
+        });
+        
+        // Pastikan countdown berjalan meskipun halaman sudah dimuat
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', startCountdown);
+        } else {
+            startCountdown();
+        }
+    </script>
+</body>
+</html>

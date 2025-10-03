@@ -1,0 +1,119 @@
+[
+    {
+      "name": "Thrill",
+      "effect": "+16 Adaptive Attack"
+    },
+    {
+      "name": "Swift",
+      "effect": "+10% Attack Speed"
+    },
+    {
+      "name": "Vitality",
+      "effect": "+225 Max HP"
+    },
+    {
+      "name": "Rupture",
+      "effect": "+5 Adaptive Penetration",
+      "description": "Memberikan Physical Penetration jika Physical Attack lebih tinggi dari Magic Power, jika sebaliknya memberikan Magic Penetration"
+    },
+    {
+      "name": "Inspire",
+      "effect": "+5% Cooldown Reduction",
+      "description": "Meningkatkan Pemulihan Mana"
+    },
+    {
+      "name": "Firmness",
+      "effect": "+8 Physical Defense & +8 Magical Defense"
+    },
+    {
+      "name": "Agility",
+      "effect": "+4% Movement Speed"
+    },
+    {
+      "name": "Fatal",
+      "effect": "+5% Critical Chance & +5% Critical Damage"
+    },
+    {
+      "name": "Wilderness Blessing",
+      "effect": "+10% Movement Speed di Jungle/Sungai",
+      "description": "Bonus berkurang setengah saat melawan Hero musuh, Lord, atau Turtle"
+    },
+    {
+      "name": "Seasoned Hunter",
+      "effect": "+15% Damage ke Lord & Turtle",
+      "description": "Hanya setengah efek terhadap Creep biasa, tidak mempengaruhi Retribution"
+    },
+    {
+      "name": "Master Assassin",
+      "effect": "+7% Damage tambahan ke Hero yang sendirian di sekitar"
+    },
+    {
+      "name": "Festival of Blood",
+      "effect": "+6% Spell Vamp",
+      "description": "Mendapat 0.5% tambahan Spell Vamp per Kill/Assist, maks. 120 stack"
+    },
+    {
+      "name": "Pull Yourself Together",
+      "effect": "-12% Cooldown Battle Spell & Equipment Aktif",
+      "description": "Setiap Kill/Assist memberi -1% cooldown tambahan, maks. 8 stack"
+    },
+    {
+      "name": "Weapon Master",
+      "effect": "+8% bonus dari Equipment, Emblem, dan Skill",
+      "description": "Peningkatan untuk Physical Attack & Magic Power"
+    },
+    {
+      "name": "Bargain Hunter",
+      "effect": "Membeli Equipment hanya 95% dari harga normal"
+    },
+    {
+      "name": "Tenacity",
+      "effect": "Saat HP <50%, pengurangan damage meningkat 5%"
+    },
+    {
+      "name": "Impure Rage",
+      "effect": "Skill memberi +4% Max HP target sebagai Adaptive Damage",
+      "description": "Pulihkan 2% Mana / 1% HP jika tidak pakai Mana, +120 damage ke non-hero, cooldown 5s"
+    },
+    {
+      "name": "Quantum Charge",
+      "effect": "Basic Attack beri +30% Movement Speed & pulihkan 75–180 HP",
+      "description": "Durasi 1.5s, cooldown 10s"
+    },
+    {
+      "name": "War Cry",
+      "effect": "Setelah 3 serangan ke hero, semua damage +8% selama 6s",
+      "description": "Cooldown: 6s, serangan ganda dihitung 1 kali"
+    },
+    {
+      "name": "Killing Spree",
+      "effect": "Damage ke hero <30% HP pulihkan 15% HP dan +20% Movement Speed",
+      "description": "Cooldown reset jika dapat eliminasi, durasi 3s, cooldown 30s"
+    },
+    {
+      "name": "Concussive Blast",
+      "effect": "Setelah Basic Attack, beri 100 + 7% Total HP sebagai Magic Damage",
+      "description": "Cooldown: 15s"
+    },
+    {
+      "name": "Lethal Ignition",
+      "effect": "Jika dalam 5s beri damage >7% Max HP sebanyak 3x, bakar musuh",
+      "description": "Damage: 162–750 Adaptive, cooldown 15s"
+    },
+    {
+      "name": "Brave Smite",
+      "effect": "Skill mengenai hero musuh memulihkan 5% Max HP",
+      "description": "Cooldown: 6s"
+    },
+    {
+      "name": "Focusing Mark",
+      "effect": "Damage ke hero lawan beri +6% damage dan +10% Movement Speed ke tim",
+      "description": "Durasi 3s, cooldown 4s"
+    },
+    {
+      "name": "Weakness Finder",
+      "effect": "Basic Attack beri 50% Slow & -30% Attack Speed",
+      "description": "Durasi 1s, cooldown 10s, basic attack kurangi cooldown hingga 3s"
+    }
+  ]
+  

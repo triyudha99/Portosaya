@@ -1,0 +1,333 @@
+{
+    "items": {
+      "attack": [
+        {
+          "name": "Malefic Gun",
+          "stats": "+40 Physical Attack | +20% Attack Speed",
+          "passives": [
+            "Armor Buster: Increase Physical Penetration by 30%.",
+            "Malefic Energy: Increases Basic Attack range by 12%. When hitting a target, gains 10% Movement Speed for 0.5s."
+          ]
+        },
+        {
+          "name": "Great Dragon Spear",
+          "stats": "+70 Physical Attack | +10% Cooldown Reduction | +20% Crit Chance",
+          "passives": [
+            "Supreme Warrior: After casting an Ultimate, increase Movement Speed by 30% for 7.5s (15s cooldown)."
+          ]
+        },
+        {
+          "name": "Sea Halberd",
+          "stats": "+80 Physical Attack | +20% Attack Speed",
+          "passives": [
+            "Lifebane: Reduces Shield and HP Regen by 40% for 3s on hit.",
+            "Punish: Deal 8% extra damage to heroes with higher max HP."
+          ]
+        },
+        {
+          "name": "Rose Gold Meteor",
+          "stats": "+40 Physical Attack | +20% Attack Speed | +10% Lifesteal",
+          "passives": [
+            "Dragon Scale: 1% Lifesteal → +1 Hybrid Defense (max 50).",
+            "Lifeline: Below 30% HP, gain a 770(+70*Level) shield and 50% Movement Speed for 3s (60s cooldown)."
+          ]
+        },
+        {
+          "name": "Hunter Strike",
+          "stats": "+80 Physical Attack | +10% Cooldown Reduction | +15 Physical Penetration",
+          "passives": [
+            "Retribution: Hitting same enemy 5x grants 50% Movement Speed for 3s (8s cooldown)."
+          ]
+        },
+        {
+          "name": "Blade of Despair",
+          "stats": "+160 Physical Attack | +5% Movement Speed",
+          "passives": [
+            "Despair: Against targets below 50% HP, gain +25% Physical Attack for 2s."
+          ]
+        },
+        {
+          "name": "Blade of the Heptaseas",
+          "stats": "+70 Physical Attack | +250 HP | +15 Physical Penetration",
+          "passives": [
+            "Ambush: After 5s out of combat, next Basic Attack deals bonus damage and slows."
+          ]
+        },
+        {
+          "name": "Windtalker",
+          "stats": "+35% Attack Speed | +20% Crit Chance | +20 Movement Speed",
+          "passives": [
+            "Typhoon: Basic Attacks periodically hit 3 enemies with Magic Damage (can Crit)."
+          ]
+        },
+        {
+          "name": "Endless Battle",
+          "stats": "+60 Physical Attack | +250 HP | +10% CDR | +5% Movement Speed | +5 Mana Regen",
+          "passives": [
+            "Divine Justice: After using a skill, next Basic Attack deals True Damage and heals."
+          ]
+        },
+        {
+          "name": "Berserker's Fury",
+          "stats": "+65 Physical Attack | +25% Crit Chance | +40% Crit Damage",
+          "passives": [
+            "Doom: Crits grant +5% Physical Attack for 2s."
+          ]
+        },
+        {
+          "name": "Haas' Claws",
+          "stats": "+40 Physical Attack | +15% Attack Speed | +20% Crit Chance | +20% Lifesteal",
+          "passives": [
+            "Frenzy: Crits grant +20% Attack Speed for 2s."
+          ]
+        },
+        {
+          "name": "Malefic Roar",
+          "stats": "+60 Physical Attack",
+          "passives": [
+            "Armor Buster: +30% Physical Penetration.",
+            "Breaker: Gains extra Penetration based on enemy’s Physical Defense."
+          ]
+        },
+        {
+          "name": "War Axe",
+          "stats": "+35 Physical Attack | +400 HP | +10% CDR | +12% Spell Vamp",
+          "passives": [
+            "Fighting Spirit: Attacks grant bonus Physical Attack and True Damage at max stacks."
+          ]
+        },
+        {
+          "name": "Wind of Nature",
+          "stats": "+30 Physical Attack | +20% Attack Speed | +10% Lifesteal",
+          "passives": [
+            "Wind Chant (Active): Immune to Physical Damage for 2s (halved for non-Marksmen)."
+          ]
+        },
+        {
+          "name": "Golden Staff",
+          "stats": "+55 Physical Attack | +15% Attack Speed",
+          "passives": [
+            "Swift: Converts Crit Chance → Attack Speed.",
+            "Endless Strike: Non-Crit attacks enhance next attack."
+          ]
+        },
+        {
+          "name": "Corrosion Scythe",
+          "stats": "+30 Physical Attack | +30% Attack Speed | +5% Movement Speed",
+          "passives": [
+            "Corrosive: Basic Attacks slow and deal bonus damage.",
+            "Impulse: Grants stackable Attack Speed."
+          ]
+        },
+        {
+          "name": "Demon Hunter Sword",
+          "stats": "+35 Physical Attack | +20% Attack Speed | +8% Lifesteal",
+          "passives": [
+            "Engulf: Basic Attacks deal 8% of target's current HP.",
+            "Devour: Grants Lifesteal on hit."
+          ]
+        }
+      ],
+      "magic": [
+        {
+          "name": "Blood Wings",
+          "stats": "+90 Magic Power",
+          "passives": [
+            "Guard: Grants a regenerating shield that boosts Movement Speed."
+          ]
+        },
+        {
+          "name": "Ice Queen Wand",
+          "stats": "+75 Magic Power | +10% Spell Vamp | +300 HP | +7% Movement Speed",
+          "passives": [
+            "Ice Bound: Skills slow enemies (stackable)."
+          ]
+        },
+        {
+          "name": "Concentrated Energy",
+          "stats": "+70 Magic Power | +400 HP | +20% Hybrid Lifesteal",
+          "passives": [
+            "Recharge: Stacks grant bonus Magic Power and damage."
+          ]
+        },
+        {
+          "name": "Holy Crystal",
+          "stats": "+185 Magic Power",
+          "passives": [
+            "Mystery: Gains 21%-35% extra Magic Power (scales with level)."
+          ]
+        },
+        {
+          "name": "Divine Glaive",
+          "stats": "+65 Magic Power | +40% Magic Penetration",
+          "passives": [
+            "Spellbreaker: Penetration scales with enemy’s Magic Defense."
+          ]
+        },
+        {
+          "name": "Clock of Destiny",
+          "stats": "+45 Magic Power | +400 HP | +400 Mana | +10% CDR",
+          "passives": [
+            "Destiny: Stacks grant Hybrid Defense.",
+            "Gift: Heals and restores Mana below 50% HP/Mana (60s cooldown)."
+          ]
+        }
+      ],
+      "defense": [
+        {
+          "name": "Oracle",
+          "stats": "+850 HP | +20 Physical Defense | +20 Magic Defense | +10% CDR",
+          "passives": [
+            "Bless: Increases healing/shield effects by 30%."
+          ]
+        },
+        {
+          "name": "Guardian Helmet",
+          "stats": "+1800 HP | +20 HP Regen",
+          "passives": [
+            "Recovery: Continuously regenerates HP."
+          ]
+        },
+        {
+          "name": "Blade Armor",
+          "stats": "+70 Physical Defense | +20% Crit Damage Reduction",
+          "passives": [
+            "Bladed Armor: Reflects damage and slows attackers."
+          ]
+        },
+        {
+          "name": "Cursed Helmet",
+          "stats": "+1200 HP | +20 Magic Defense",
+          "passives": [
+            "Burning Soul: Deals Magic Damage to nearby enemies.",
+            "Curse: Reduces enemy Hybrid Defense."
+          ]
+        },
+        {
+          "name": "Thunder Belt",
+          "stats": "+600 HP | +15 Physical/Magic Defense | +20 Movement Speed",
+          "passives": [
+            "Thunderbolt: Every 4s, next Basic Attack deals True Damage and slows."
+          ]
+        },
+        {
+          "name": "Queen's Wings",
+          "stats": "+750 HP | +30 Adaptive Attack | +10% CDR | +10% Spell Vamp",
+          "passives": [
+            "Demonize: Below 40% HP, gain 30% Damage Reduction and -2s skill CD (60s cooldown).",
+            "Defiance: Up to 15% extra damage based on missing HP."
+          ]
+        },
+        {
+          "name": "Immortality",
+          "stats": "+850 HP | +15 Physical Defense",
+          "passives": [
+            "Immortal: Resurrects with 16% HP after death (210s cooldown)."
+          ]
+        },
+        {
+          "name": "Dominance Ice",
+          "stats": "+55 Physical Defense | +250 HP | +5% Movement Speed",
+          "passives": [
+            "Arctic Cold: Reduces attacker’s Attack Speed.",
+            "Lifebane: Reduces Shield/HP Regen of attackers."
+          ]
+        },
+        {
+          "name": "Athena's Shield",
+          "stats": "+900 HP | +48 Magic Defense | +2 HP Regen",
+          "passives": [
+            "Shield: Grants 25% Magic Damage Reduction for 3s when hit."
+          ]
+        },
+        {
+          "name": "Antique Cuirass",
+          "stats": "+920 HP | +40 Physical Defense | +4 HP Regen",
+          "passives": [
+            "Deter: Reduces attacker’s Physical Damage by 6% per stack (max 3)."
+          ]
+        },
+        {
+          "name": "Radiant Armor",
+          "stats": "+950 HP | +40 Magic Defense | +12 HP Regen",
+          "passives": [
+            "Holy Blessing: Gains Magic Defense stacks when hit by Magic Damage."
+          ]
+        }
+      ],
+      "movement": [
+        {
+          "name": "Swift Boots",
+          "stats": "+40 Movement Speed | +15% Attack Speed"
+        },
+        {
+          "name": "Arcane Boots",
+          "stats": "+40 Movement Speed | +10 Magic Penetration"
+        },
+        {
+          "name": "Magic Shoes",
+          "stats": "+40 Movement Speed | +10% Cooldown Reduction"
+        },
+        {
+          "name": "Tough Boots",
+          "stats": "+40 Movement Speed | +18 Magic Defense",
+          "passives": [
+            "Fortitude: Reduces CC duration by 25%."
+          ]
+        },
+        {
+          "name": "Warrior Boots",
+          "stats": "+40 Movement Speed | +18 Physical Defense",
+          "passives": [
+            "Valor: Gains Physical Defense stacks when hit."
+          ]
+        },
+        {
+          "name": "Demon Shoes",
+          "stats": "+40 Movement Speed | +10 Mana Regen",
+          "passives": [
+            "Mysticism: Restores 4% Mana on minion kill/assist."
+          ]
+        },
+        {
+          "name": "Rapid Boots",
+          "stats": "+65 Movement Speed | +35% Slow Reduction | +12 HP Regen",
+          "passives": [
+            "Side Effect: Lose 25 Movement Speed when damaged/dealing damage."
+          ]
+        }
+      ],
+      "jungle": [
+        {
+          "name": "Flame Retribution",
+          "effect": "Steals 58–100 Physical/Magic Power for 4s (upgrades after 5 kills/assists)."
+        },
+        {
+          "name": "Ice Retribution",
+          "effect": "Steals 72–100 Movement Speed for 4s (upgrades after 5 kills/assists)."
+        },
+        {
+          "name": "Bloody Retribution",
+          "effect": "Steals HP equal to 250 + 20% extra HP for 4s (upgrades after 5 kills/assists)."
+        }
+      ],
+      "roaming": [
+        {
+          "name": "Active - Conceal",
+          "effect": "Conceals allies for 5s, grants Movement Speed (scales with Thriving Gold)."
+        },
+        {
+          "name": "Passive - Encourage",
+          "effect": "Grants allies bonus Attack, Magic Power, and Attack Speed."
+        },
+        {
+          "name": "Passive - Favor",
+          "effect": "Every 15s, enhances healing/shield on lowest HP ally."
+        },
+        {
+          "name": "Passive - Dire Hit",
+          "effect": "Marks enemies for 3s; allies deal bonus 7–18% Max HP damage (15s cooldown)."
+        }
+      ]
+    }
+  }

@@ -1,0 +1,29 @@
+{
+    "hero": {
+      "name": "Mia",
+      "level": 15,
+      "attributes": {
+        "HP": 4367,
+        "HP_Regen": 9.0,
+        "Mana": 1900,
+        "Mana_Regen": 6.8,
+        "Physical_Attack": 255,
+        "Magic_Power": 0,
+        "Physical_Defense": {
+          "value": 74,
+          "damage_reduction": "38.1%"
+        },
+        "Magic_Defense": {
+          "value": 50,
+          "damage_reduction": "29.4%"
+        },
+        "Attack_Speed": {
+          "value": 1.41,
+          "ratio": "100%"
+        },
+        "Critical_Damage": "200%",
+        "Movement_Speed": 240,
+        "Basic_Attack_Range": 4.8
+      }
+    }
+  }

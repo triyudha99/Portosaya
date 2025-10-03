@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Absensi RFID</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="mb-3 p-3 bg-danger-subtle text-center fw-bold" style="border:1px solid #faa;">DATA ABSENSI : <span id="absenDate"></span></div>
+        <form id="filterForm">
+          <div class="mb-2">
+            <label class="form-label fw-bold">JURUSAN</label>
+            <input class="form-control" id="filterJurusan" list="listJurusan" placeholder="Ketik atau pilih jurusan">
+            <datalist id="listJurusan"></datalist>
+          </div>
+          <div class="mb-2">
+            <label class="form-label fw-bold">SEMESTER</label>
+            <input class="form-control" id="filterSemester" list="listSemester" placeholder="Ketik atau pilih semester" autocomplete="off">
+            <datalist id="listSemester"></datalist>
+            <small class="text-muted">Bisa ketik manual atau pilih dari daftar</small>
+          </div>
+          <div class="mb-2">
+            <label class="form-label fw-bold">MATA KULIAH</label>
+            <input class="form-control" id="filterMatkul" list="listMatkul" placeholder="Ketik atau pilih mata kuliah">
+            <datalist id="listMatkul"></datalist>
+          </div>
+          <button type="button" class="btn btn-danger w-100 mt-2" id="downloadBtn">unduh data</button>
+        </form>
+        <a href="tambah.html" class="btn btn-success w-100 mt-3">Tambah Data Mahasiswa</a>
+        <a href="roster.html" class="btn btn-info w-100 mt-2">Roster Daftar Jadwal</a>
+      </div>
+      <div class="col-md-9">
+        <div class="table-responsive">
+          <table class="table table-bordered text-center" id="absenTable">
+            <thead class="table-dark">
+              <tr>
+                <th>nama mahasiswa</th>
+                <th>uid</th>
+                <th>tanggal-waktu absen</th>
+                <th>jurusan</th>
+                <th>semester</th>
+                <th>mata kuliah</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data akan diisi oleh JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Helper: fetch all users and jadwal
+    let users = [], jadwal = [], absensi = [];
+    async function fetchAllData() {
+      const [userRes, jadwalRes, absenRes] = await Promise.all([
+        fetch('/api/users'),
+        fetch('/api/jadwal'),
+        fetch('/api/absen')
+      ]);
+      users = await userRes.json();
+      jadwal = await jadwalRes.json();
+      absensi = await absenRes.json();
+    }
+
+    // Helper: get user by UID
+    function getUserByUid(uid) {
+      return users.find(u => u.uid === uid);
+    }
+    // Helper: get jadwal by jurusan, semester, waktu absen
+    function getMatkulByUserAndWaktu(user, waktu) {
+      if (!user) return null;
+      const tgl = new Date(waktu);
+      const hari = tgl.toLocaleDateString('id-ID', { weekday: 'long' }).toUpperCase();
+      return jadwal.find(j => j.jurusan === user.jurusan && String(j.semester) === String(user.semester) && j.hari === hari);
+    }
+
+    // Populate filter options
+    function populateFilters() {
+      const jurusanSet = new Set(users.map(u => u.jurusan));
+      const semesterSet = new Set(users.map(u => u.semester));
+      const matkulSet = new Set(jadwal.map(j => j.matkul));
+      const jurusanList = document.getElementById('listJurusan');
+      const semesterList = document.getElementById('listSemester');
+      const matkulList = document.getElementById('listMatkul');
+      jurusanList.innerHTML = [...jurusanSet].map(j => `<option value="${j}">`).join('');
+      // Tambahkan opsi 1-14 ke semester agar admin bisa pilih atau ketik manual
+      let semesterOptions = new Set([...semesterSet, ...Array.from({length:14},(_,i)=>String(i+1))]);
+      semesterList.innerHTML = [...semesterOptions].map(s => `<option value="${s}">`).join('');
+      matkulList.innerHTML = [...matkulSet].map(m => `<option value="${m}">`).join('');
+    }
+
+    // Render table
+    function renderAbsenTable() {
+      const jurusanF = document.getElementById('filterJurusan').value;
+      const semesterF = document.getElementById('filterSemester').value;
+      const matkulF = document.getElementById('filterMatkul').value;
+      const tbody = document.querySelector('#absenTable tbody');
+      tbody.innerHTML = '';
+      let filtered = absensi.map(a => {
+        const user = getUserByUid(a.uid);
+        const jadwalMatch = getMatkulByUserAndWaktu(user, a.waktu);
+        return {
+          nama: user ? user.nama : '-',
+          uid: a.uid,
+          waktu: a.waktu,
+          jurusan: user ? user.jurusan : '-',
+          semester: user ? user.semester : '-',
+          matkul: jadwalMatch ? jadwalMatch.matkul : '-'
+        };
+      });
+      if (jurusanF) filtered = filtered.filter(f => f.jurusan === jurusanF);
+      if (semesterF) filtered = filtered.filter(f => String(f.semester) === String(semesterF));
+      if (matkulF) filtered = filtered.filter(f => f.matkul === matkulF);
+      filtered.forEach(row => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `<td>${row.nama}</td><td>${row.uid}</td><td>${new Date(row.waktu).toLocaleString('id-ID')}</td><td>${row.jurusan}</td><td>${row.semester}</td><td>${row.matkul}</td>`;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Download as CSV
+    document.getElementById('downloadBtn').onclick = function() {
+      let csv = 'Nama Mahasiswa,UID,Tanggal Waktu Absen,Jurusan,Semester,Mata Kuliah\n';
+      const rows = document.querySelectorAll('#absenTable tbody tr');
+      rows.forEach(tr => {
+        const cols = [...tr.children].map(td => '"' + td.textContent.replace(/"/g, '""') + '"');
+        csv += cols.join(',') + '\n';
+      });
+      const blob = new Blob([csv], { type: 'text/csv' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'data_absensi.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+
+    // Filter event
+    document.getElementById('filterForm').onchange = renderAbsenTable;
+    document.getElementById('filterJurusan').oninput = renderAbsenTable;
+    document.getElementById('filterSemester').oninput = renderAbsenTable;
+    document.getElementById('filterMatkul').oninput = renderAbsenTable;
+
+    // Tanggal hari ini
+    document.getElementById('absenDate').textContent = new Date().toLocaleDateString('id-ID');
+
+    // Main
+    (async function() {
+      await fetchAllData();
+      populateFilters();
+      renderAbsenTable();
+    })();
+  </script>
+</body>
+</html>

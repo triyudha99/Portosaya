@@ -1,0 +1,163 @@
+/* Custom Styles */
+.hidden {
+    display: none;
+}
+@media (min-width: 768px) {
+    .hidden {
+        display: block;
+    }
+}
+body {
+    transition: background-color 0.5s, color 0.5s;
+    background-image: url('/gambar/bg02.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    overflow: hidden; /* Prevent body from scrolling */
+}
+.content {
+    overflow-y: auto; /* Allow content to scroll */
+    height: 100vh; /* Full viewport height */
+}
+.menu-open {
+    transform: translateX(0);
+}
+.menu-closed {
+    transform: translateX(-100%);
+}
+.transition-transform {
+    transition: transform 0.3s ease-in-out;
+}
+.red-shadow {
+    box-shadow: 0 4px 8px rgba(255, 0, 0, 0.5);
+}
+.hamburger {
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.hamburger .line {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 5px 0;
+    transition: all 0.3s ease-in-out;
+}
+.hamburger.open .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open .line:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.open .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+.custom-text-size {
+    font-size: 28px; /* Sesuaikan ukuran teks sesuai kebutuhan */
+}
+.font-bodoni {
+    font-family: 'Bodoni Moda SC', serif;
+}
+.gloria-hallelujah-regular {
+    font-family: "Gloria Hallelujah", cursive;
+}
+.song-myung-regular {
+    font-family: "Song Myung", serif;
+}
+
+/* Animasi rotasi dan shadow putih untuk ikon sharinggan */
+@keyframes rotate-eye {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.sharingan-animate {
+  animation: rotate-eye 2s linear infinite;
+  box-shadow: 0 0 20px 5px white;
+  border-radius: 50%;
+}
+
+/* Sharingan hover effect for skill cards */
+.skill-card {
+  transition: background 0.4s, box-shadow 0.4s, transform 0.2s;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  z-index: 1;
+  border: 1.5px solid #ff2222 !important; /* Border merah tipis */
+  background-color: rgba(50,51,57,0.65) !important; /* Lebih transparan */
+}
+.skill-card.hovered {
+  /* Shadow: white to red gradient, thinner white border */
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.8), 0 0 30px 10px rgba(255,0,0,0.7);
+}
+.skill-card.hovered::before {
+  content: '';
+  display: block;
+  position: absolute;
+  inset: 0;
+  background-image: var(--sharingan-img);
+  background-size: 90px 90px; /* Ukuran tetap, proporsional di tengah */
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 16px;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 1;
+}
+.skill-card .skill-img, .skill-card .skill-label {
+  position: relative;
+  z-index: 2;
+}
+.skill-card,
+.skill-card:focus,
+.skill-card:active {
+  outline: none !important;
+}
+
+#projects {
+    background: none !important;
+}
+
+.group:hover .group-hover\:opacity-100 {
+    opacity: 1 !important;
+}
+
+.group .group-hover\:opacity-100 {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hapus efek fade-in-scroll */
+.fade-in-scroll,
+.fade-in-scroll.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Pastikan animasi burung gagak selalu tampil di atas dan tidak terpengaruh efek scroll */
+#crows-animation {
+  opacity: 1 !important;
+  transition: none !important;
+  z-index: 50 !important;
+}
+
+/* Sedikit efek parallax pada background utama */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: -1;
+  opacity: 0.7;
+  /* Hapus efek blur dan brightness */
+  filter: none;
+  pointer-events: none;
+}

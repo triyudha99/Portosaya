@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Ensure this script is included if using CDN -->
+    <!-- If using local Tailwind CSS file, ensure the path is correct -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Song+Myung&display=swap" rel="stylesheet">
+</head>
+<body class="bg-black text-white" id="body">
+    <div class="content">
+        <!-- Navbar -->
+        <nav class="flex flex-col md:flex-row justify-between items-center p-6 mt-4">
+            <div class="flex justify-between w-full md:w-auto">
+                <h1 class="text-2xl font-bold mb-4 md:mb-0 md:ml-10">DIMASTRIYUDA</h1>
+                <div class="flex items-center">
+                    <button id="mode-switch-mobile" class="md:hidden focus:outline-none p-0 mr-4">
+                        <img src="/gambar/sharinggan (2).png" alt="Dark Mode" id="mode-icon-mobile" class="w-8 h-8 rounded-full red-shadow">
+                    </button>
+                    <div id="menu-btn" class="hamburger md:hidden">
+                        <div class="line"></div>
+                        <div class="line"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+            <ul id="menu" class="flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-6 mx-auto md:flex hidden">
+                <li><a href="#home" class="hover:text-yellow-400 text-white bg-red-500 bg-opacity-50 border border-red-700 p-2 rounded h-10 w-28 flex items-center justify-center">Home</a></li>
+                <li><a href="#about" class="hover:text-yellow-400 text-white bg-red-500 bg-opacity-50 border border-red-700 p-2 rounded h-10 w-28 flex items-center justify-center ">About Me</a></li>
+                <li><a href="#skills" class="hover:text-yellow-400 text-white bg-red-500 bg-opacity-50 border border-red-700 p-2 rounded h-10 w-28 flex items-center justify-center">Skills</a></li>
+                <li><a href="#projects" class="hover:text-yellow-400 text-white bg-red-500 bg-opacity-50 border border-red-700 p-2 rounded h-10 w-28 flex items-center justify-center">Project</a></li>
+                <!-- <li><a href="#blog" class="hover:text-yellow-400 text-white bg-red-500 bg-opacity-50 border border-red-700 p-2 rounded h-10 w-28 flex items-center justify-center">Blog</a></li> -->
+                <li class="hidden md:block">
+                    <button id="mode-switch-desktop" class="focus:outline-none p-0 mr-4">
+                        <img src="/gambar/sharinggan (1).png" alt="Dark Mode" id="mode-icon-desktop" class="w-8 h-8 rounded-full red-shadow">
+                    </button>
+                </li>
+            </ul>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="fixed top-20 left-0 w-full bg-gray-400 bg-opacity-75 text-white p-6 menu-closed transition-transform">
+            <ul class="space-y-6 text-center">
+                <li><a href="#home" class="hover:text-yellow-400 hover:bg-gray-600 border-b border-gray-600 pb-2 block w-full py-3">Home</a></li>
+                <li><a href="#about" class="hover:text-yellow-400 hover:bg-gray-600 border-b border-gray-600 pb-2 block w-full py-3">About Me</a></li>
+                <li><a href="#skills" class="hover:text-yellow-400 hover:bg-gray-600 border-b border-gray-600 pb-2 block w-full py-3">Skills</a></li>
+                <li><a href="#projects" class="hover:text-yellow-400 hover:bg-gray-600 border-b border-gray-600 pb-2 block w-full py-3">Project</a></li>
+                <li><a href="#blog" class="hover:text-yellow-400 hover:bg-gray-600 border-b border-gray-600 pb-2 block w-full py-3">Blog</a></li>
+            </ul>
+        </div>
+
+       <!-- Main Content -->
+<section id="home" class="min-h-screen flex items-center justify-center fade-in-scroll">
+    <div class="max-w-5xl mx-auto px-6 md:flex md:items-center md:justify-between gap-y-6 md:gap-0">
+        <!-- Left Section (Text) -->
+        <div class="md:w-1/2 space-y-4 md:-mt-32 md:mb-0 text-center md:text-left">
+            <h1 class="text-4xl md:text-5xl font-bold">
+                I'M <span class="text-red-600">MUHAMMAD</span><br> A Human Being...
+            </h1>
+            <p class="text-gray-300 text-lg font-bodoni">
+                In darkness, I create. Through sacrifice, I refine. Design is not what is seen, but what is felt in the shadows
+            </p>
+            <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4 justify-center md:justify-start">
+                <a href="mailto:muhammadsyahputra65@outlook.co.id" class="bg-red-600 text-black px-6 py-3 rounded-full font-semibold hover:bg-red-700 transition text-center inline-block">
+                    Contact Me
+                </a>
+                <a href="mailto:muhammadsyahputra65@outlook.co.id" class="border-2 border-red-600 px-6 py-3 rounded-full font-semibold hover:bg-red-600 hover:text-black transition text-center inline-block">
+                    Hire Me
+                </a>
+            </div>
+            <div class="flex justify-center md:justify-start space-x-4 mt-6">
+                
+                <!-- Facebook Icon -->
+    <a href="https://github.com/triyudha99" target="_blank" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-red-600 transition">
+        <img <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" class="w-6 h-6">
+    </a>
+    
+    <!-- Instagram Icon -->
+    <a href="https://www.instagram.com/dmz_triyuda/" target="_blank" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-red-600 transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="w-6 h-6">
+    </a>
+                <a href="https://lked.in/dmz" target="_blank" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-red-600 transition">
+                    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="w-6 h-6">
+                </a>
+                
+            </div>
+        </div>
+        
+        <!-- Right Section (Text) -->
+        <div class="md:w-1/2 mt-4 md:mt-0 text-center md:text-left md:ml-20">
+            <h2 class="font-bold text-red-600 custom-text-size">Those who forgive themselves, 
+                and are able to accept their true nature… They are the strong ones!</h2>
+        </div>
+    </div>
+</section>
+              
+<!-- section skill -->
+       <!-- section skill -->
+<section id="skills" class="w-full min-h-screen flex flex-col justify-center items-center py-10 fade-in-scroll">
+    <!-- Title for Skills Section -->
+    <div class="w-full text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold text-white font-bodoni">My Skills</h2>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 justify-center">
+        <!-- Skill Card Example -->
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Python</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Flutter</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition border-4 border-orange-300 skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Ubuntu</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Git Source Control</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/erpnext/erpnext-original.svg" alt="ERPNext" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">ERPNext</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">MongoDB</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML & CSS" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Html & CSS</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">JavaScript</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/frappe/frappe-original.svg" alt="Frappe" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Frappe</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt=".Net" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">.Net</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">Flask Microweb Framework</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">MySQL</span>
+        </div>
+        <div class="bg-[#323339] rounded-xl flex flex-col items-center justify-center p-5 shadow-md hover:scale-105 transition skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" class="w-10 h-10 mb-2 skill-img">
+            <span class="text-white font-semibold skill-label">AWS Server</span>
+        </div>
+    </div>
+</section>
+<!-- About Me Section -->
+<section id="about" class="relative flex items-center justify-center min-h-screen fade-in-scroll">
+  <!-- Container animasi burung gagak (menutupi seluruh halaman) -->
+  <div id="crows-animation" class="pointer-events-none fixed inset-0 z-50"></div>
+  <!-- Social Icons Vertical -->
+  <div class="absolute left-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 z-10">
+    <a href="https://github.com/triyudha99" target="_blank" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-github"></i></a>
+    <a href="https://www.instagram.com/dmz_triyuda/" target="_blank" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+    <a href="mailto:muhammadsyahputra65@outlook.co.id" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+    <a href="https://lked.in/dmz" target="_blank" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  <!-- Main Content -->
+  <div class="flex flex-col items-center justify-center w-full z-10">
+    <div class="relative flex items-center justify-center w-full mb-6" style="min-height:340px;">
+      <img src="/mata shraringgan red/Itachi-PNG-Isolated-HD.png" alt="Profile Itachi" class="max-h-[340px] md:max-h-[420px] w-auto mx-auto" style="background: none; border: none; border-radius: 0; box-shadow: none;" />
+    </div>
+    <p class="text-gray-300 text-sm md:text-base mb-2 tracking-wide">HELLO THERE, NICE TO MEET YOU</p>
+    <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-4 text-center" style="font-family: 'Montserrat', Arial, sans-serif;">DIMASTRIYUDA</h1>
+    <p class="text-gray-300 max-w-xl text-center mb-6 px-4 md:px-0">As a seasoned UI/UX Designer with over 3 years of expertise, I offer a comprehensive range of services tailored to enhance the digital presence of businesses and individuals alike.</p>
+  </div>
+</section>
+<!-- Portfolio Section -->
+<section id="projects" class="w-full min-h-screen flex flex-col items-center justify-center py-10 fade-in-scroll">
+  <div class="w-full text-center mb-10">
+    <h2 class="text-3xl md:text-4xl font-bold text-white font-bodoni">Portfolio</h2>
+    <div class="flex justify-center mt-2 space-x-2">
+      <span class="w-2 h-2 bg-yellow-300 rounded-full inline-block"></span>
+      <span class="w-2 h-2 bg-yellow-300 rounded-full inline-block opacity-70"></span>
+      <span class="w-2 h-2 bg-yellow-300 rounded-full inline-block opacity-40"></span>
+      <span class="w-2 h-2 bg-yellow-300 rounded-full inline-block opacity-20"></span>
+    </div>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-full max-w-4xl px-4">
+    <!-- Project Card 1 -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="/gambar/bg003.png" alt="Project 1" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <span class="text-white text-lg font-bold">Project 1</span>
+      </div>
+    </div>
+    <!-- Project Card 2 (with overlay) -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="/gambar/bg02.jpg" alt="Project 2" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <h3 class="text-white text-lg font-bold mb-2">Amazon Scrapper</h3>
+        <p class="text-gray-200 text-sm mb-3 text-center">A simple blog which has user authentication such as Sign Up.</p>
+      </div>
+    </div>
+    <!-- Project Card 3 -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="/gambar/prince.jpeg" alt="Project 3" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <span class="text-white text-lg font-bold">Project 3</span>
+      </div>
+    </div>
+    <!-- Project Card 4 -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Project 4" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <span class="text-white text-lg font-bold">Project 4</span>
+      </div>
+    </div>
+    <!-- Project Card 5 -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Project 5" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <span class="text-white text-lg font-bold">Project 5</span>
+      </div>
+    </div>
+    <!-- Project Card 6 -->
+    <div class="rounded-xl overflow-hidden bg-[#23242a] shadow-md flex items-center justify-center group relative">
+      <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 6" class="object-cover w-full h-48">
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition bg-black bg-opacity-60">
+        <span class="text-white text-lg font-bold">Project 6</span>
+      </div>
+    </div>
+  </div>
+</section>
+    </div>
+    <!-- bagian bawah -->
+    
+    <script src="scripts.js"></script>
+
+  </body>
+</html>

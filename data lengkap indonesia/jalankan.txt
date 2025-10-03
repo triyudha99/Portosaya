@@ -1,0 +1,2 @@
+frontend : datalengkapindonesia\frontend npm start
+backend : node app.js

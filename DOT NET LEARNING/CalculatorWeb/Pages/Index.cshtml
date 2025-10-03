@@ -1,0 +1,43 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Kalkulator Web";
+}
+
+<div class="container mt-5" style="max-width: 500px;">
+    <h2 class="mb-4 text-center">Kalkulator Sederhana</h2>
+    <form method="post">
+        <div class="mb-3">
+            <label for="number1" class="form-label">Angka Pertama</label>
+            <input asp-for="Number1" class="form-control" id="number1" type="number" step="any" required />
+        </div>
+        <div class="mb-3">
+            <label for="number2" class="form-label">Angka Kedua</label>
+            <input asp-for="Number2" class="form-control" id="number2" type="number" step="any" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Operasi</label>
+            <select asp-for="Operation" class="form-select" required>
+                <option value="">-- Pilih Operasi --</option>
+                <option value="add">Penjumlahan (+)</option>
+                <option value="sub">Pengurangan (-)</option>
+                <option value="mul">Perkalian (×)</option>
+                <option value="div">Pembagian (÷)</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Hitung</button>
+    </form>
+
+    @if (Model.Result != null)
+    {
+        <div class="alert alert-success mt-4 text-center">
+            <strong>Hasil:</strong> @Model.Result
+        </div>
+    }
+    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+    {
+        <div class="alert alert-danger mt-4 text-center">
+            <strong>Error:</strong> @Model.ErrorMessage
+        </div>
+    }
+</div>

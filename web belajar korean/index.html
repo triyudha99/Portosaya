@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Bahasa Korea Sederhana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content">
+        <h1>같이 한국어를 배워요!</h1>
+        <div class="characters-row">
+            <div>
+                <img src="1748604484699.png" alt="Anak laki-laki" class="character-img" id="img-laki">
+                <div class="speech-box" id="user-box">
+                    <input type="text" id="user-input">
+                    <button id="send-btn">Talk</button>
+                </div>
+            </div>
+            <div>
+                <img src="1748606488833.png" alt="Anak perempuan" class="character-img" id="img-perempuan">
+                <div class="speech-box" id="ai-box">
+                    <span id="ai-response">...</span>
+                </div>
+            </div>
+        </div>
+        <div class="audio-controls">
+            <button id="prev-audio">⏮️</button>
+            <button id="play-audio">▶️</button>
+            <button id="next-audio">⏭️</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gundam 3D Model</title>
+    <link rel="stylesheet" href="stylegundam.css">
+</head>
+<body>
+    <div id="viewer"></div>
+    <div id="controls-info">
+        <h3>Kontrol Animasi:</h3>
+        <p>0-9: Pilih animasi | ↑↓: Selanjutnya/Sebelumnya</p>
+        <p>I: Idle | R: Rifle | K: Kick | A: Appear</p>
+        <p><strong>L: Toggle Loop | SPACE: Pause/Resume</strong></p>
+        <p><strong>+/=: Terang | -: Gelap</strong></p>
+        <p id="loop-status">🔄 Loop Aktif</p>
+    </div>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GLTFLoader for loading GLB files -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <!-- OrbitControls for camera control -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <script src="scriptgundam.js"></script>
+</body>
+</html>

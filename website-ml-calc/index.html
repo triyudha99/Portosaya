@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilih Item Mobile Legends</title>
+  <style>
+    body { font-family: sans-serif; background: #e6f0f7; }
+    .container { max-width: 900px; margin: 40px auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px #0001; padding: 32px 24px; }
+    .item-slots-bar { display: flex; gap: 24px; justify-content: center; margin-bottom: 32px; }
+    .item-slot { width: 64px; height: 64px; border-radius: 50%; background: #2d9cce; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: #fff; cursor: pointer; border: 3px solid #1976a5; position: relative; transition: box-shadow 0.2s; }
+    .item-slot img { width: 56px; height: 56px; border-radius: 50%; border: 2px solid #fff; object-fit: cover; }
+    .item-slot.selected { box-shadow: 0 0 0 4px #ffd700; }
+    .item-slot .remove-btn { position: absolute; top: -8px; right: -8px; background: #e94560; color: #fff; border: none; border-radius: 50%; width: 22px; height: 22px; font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    .tabs { display: flex; gap: 0; margin-bottom: 0; }
+    .tab-btn { flex: 1; background: #16213e; color: #fff; font-weight: bold; font-size: 1.1rem; border: none; border-radius: 0 0 24px 24px/0 0 32px 32px; padding: 10px 0; cursor: pointer; margin-right: 2px; transition: background 0.2s; }
+    .tab-btn.active { background: #2d9cce; color: #fff; }
+    .item-list { display: flex; flex-wrap: wrap; gap: 18px; background: #bfe2e2; border-radius: 0 0 16px 16px/0 0 32px 32px; padding: 24px 18px 32px 18px; min-height: 180px; }
+    .item-card { background: #e3f2e1; border-radius: 18px; padding: 10px 10px 8px 10px; width: 110px; display: flex; flex-direction: column; align-items: center; box-shadow: 0 2px 8px #0001; position: relative; }
+    .item-card img { width: 56px; height: 56px; border-radius: 50%; border: 2px solid #4caf50; background: #fff; }
+    .item-card .item-name { font-size: 0.98rem; font-weight: bold; margin: 6px 0 2px 0; text-align: center; }
+    .desc-toggle { background: none; border: none; color: #1976a5; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 2px; margin-top: 2px; }
+    .item-desc { background: #fff; color: #333; border-radius: 8px; margin-top: 6px; padding: 7px 10px; font-size: 0.95rem; box-shadow: 0 2px 8px #0001; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="itemSlotsBar" class="item-slots-bar"></div>
+    <div class="tabs">
+      <button class="tab-btn active" data-role="attack">attack</button>
+      <button class="tab-btn" data-role="magic">magic</button>
+      <button class="tab-btn" data-role="defense">defense</button>
+    </div>
+    <div id="itemListContainer"></div>
+  </div>
+  <script src="item.js"></script>
+</body>
+</html> 

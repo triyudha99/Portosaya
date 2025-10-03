@@ -1,0 +1,15 @@
+=== Mia ===
+HP | 4367  
+HP Regen | 9.0  
+Mana | 1900  
+Mana Regen | 6.8  
+Physical Attack | 255  
+Magic Power | 0  
+Physical Defense | 74 (38.1% Physical Damage Reduction)  
+Magic Defense | 50 (29.4% Magic Damage Reduction)  
+Attack Speed | 1.41  
+Attack Speed Ratio | 100%  
+Critical Damage | 200%  
+Movement Speed | 240  
+Basic Attack Range | 4.8  
+Level | 15

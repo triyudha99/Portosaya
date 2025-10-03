@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Digital Hacker Text Effect</title>
+	<link rel="stylesheet" href="styles.css">
+	
+</head>
+<body>
+		<!-- Hamburger menu for mobile -->
+		<button class="hamburger" id="hamburger-menu" aria-label="Menu">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+		<!-- Navbar -->
+		<nav class="navbar-skew" id="main-navbar">
+			<a href="#" class="button_link blue" data-page="home.html"><span class="name">Home</span></a>
+			<a href="#" class="button_link blue" data-page="about.html"><span class="name">About</span></a>
+			<a href="#" class="button_link blue" data-page="projects.html"><span class="name">Projects</span></a>
+			<a href="#" class="button_link blue" data-page="contact.html"><span class="name">Contact</span></a>
+		</nav>
+	    <!-- Animated background layers -->
+	    <div class="animated-bg"></div>
+	    <!-- 3D Gundam Container -->
+	    <div id="gundam-container" class="gundam-3d"></div>
+	    <div class="neon-box">
+		    <img src="boxneon2.png" alt="box neon" class="neon-box-img">
+	    </div>
+	    <div class="neon-text-float" id="neon-animated-text"></div>
+	    <!-- Main content area for page switching -->
+	    <div id="main-content"></div>
+	
+	 <!-- Three.js CDN -->
+	 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+	 <!-- GLTFLoader for loading GLB files -->
+	 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+	 <!-- OrbitControls for camera control -->
+	 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+	 
+	<!-- JavaScript for text animation - DISABLED FOR GUNDAM VIEW -->
+	<!-- <script src="script.js"></script> -->
+	<!-- JavaScript for 3D Gundam model -->
+	<script src="gundam3d.js"></script>
+	<script src="script.js"></script>
+	</body>
+</html>

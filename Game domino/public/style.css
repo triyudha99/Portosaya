@@ -1,0 +1,514 @@
+@keyframes jackpot-glow {
+  0% {
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ffdd77, 0 0 20px #ffdd77;
+  }
+  100% {
+    text-shadow: 0 0 10px #fff, 0 0 15px #fff, 0 0 20px #ffc700, 0 0 25px #ffc700;
+  }
+}
+@keyframes coin-fall {
+  0% { transform: translateY(-100px); opacity: 1; } /* Start just above the screen */
+  100% { transform: translateY(100vh); opacity: 0; } /* Fall to the bottom */
+}
+@keyframes win-grow {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+}
+@keyframes float-up {
+    0% { transform: translateY(0) scale(0.5); opacity: 1; }
+    100% { transform: translateY(-200px) scale(1.5); opacity: 0; }
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden; /* Prevent scrollbars from background */
+}
+
+body {
+    background: url('gambaranimasi/view-slot-machines-casino.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Arial', sans-serif;
+}
+
+#game-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.game-wrapper {
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 20px;
+    padding: 20px 30px;
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 1000px;
+    width: 95%;
+}
+
+.machine {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center the slot machine and jackpot display */
+    gap: 30px;
+    width: 100%;
+}
+
+.slot-container {
+    /* The 'flex: 1' property that caused the extra width has been removed. */
+}
+
+.jackpot-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    padding: 20px;
+    border-radius: 15px;
+    border: 3px solid #ffc107;
+    box-shadow: 0 8px 16px rgba(255, 193, 7, 0.3);
+    min-width: 150px;
+    animation: jackpot-glow 2s ease-in-out infinite alternate;
+}
+
+.jackpot-image {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+}
+
+.jackpot-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+    text-align: center;
+    animation: jackpot-text-pulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes jackpot-text-pulse {
+    0% {
+        color: #333;
+        text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+    }
+    100% {
+        color: #b8860b;
+        text-shadow: 1px 1px 2px rgba(255,255,255,0.8), 0 0 10px rgba(184, 134, 11, 0.5);
+    }
+}
+
+.slot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 110px); /* Set fixed width for 3 columns */
+    gap: 10px;
+    background-color: #000;
+    padding: 10px;
+    border-radius: 10px;
+    border: 3px solid #ffc107;
+}
+
+.reel-column {
+    width: 110px;
+    height: 330px;
+    background-color: #fff;
+    overflow: hidden;
+    border: 2px solid #888;
+    border-radius: 5px;
+}
+
+.symbol-container {
+    width: 100%;
+    height: 110px; /* SYMBOL_HEIGHT */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    /* Add smooth transition for highlighting effect */
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.symbol-container.winning-symbol {
+    border: 4px solid #ff1111;
+    border-radius: 10px;
+    background-color: rgba(255, 0, 0, 0.25);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff0000;
+    z-index: 10;
+}
+
+.reel-strip img {
+    width: 90px;
+    height: 90px;
+    display: block; /* Remove extra space below image */
+    /* Margin is no longer needed as parent handles alignment */
+}
+
+#controls-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    background: rgba(0,0,0,0.4);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.4); /* Gold border */
+}
+
+#balance-display-container {
+    background-color: #000;
+    color: #ffc107;
+    font-size: 2.5rem;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid #ffc107;
+    text-shadow: 0 0 5px #ffc107;
+}
+
+.buttons-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.game-button {
+    width: auto; /* Auto width */
+    height: auto; /* Auto height */
+    padding: 15px 25px; /* Add padding */
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.game-button:active {
+    transform: scale(0.95);
+}
+.game-button:hover {
+    filter: brightness(1.2);
+}
+
+#spin-button { 
+    background-color: #28a745; /* Green */
+    border-color: #28a745;
+}
+#stop-button { 
+    background-color: #dc3545; /* Red */
+    border-color: #dc3545;
+}
+
+.hidden {
+    display: none !important; /* Use !important to ensure it always applies */
+}
+
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    bottom: 20px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+#message.win-regular {
+    color: #28a745;
+    animation: jackpot-glow 1s ease-in-out infinite alternate;
+}
+
+#message.win-bonus {
+    color: #ffc107;
+    animation: jackpot-glow 1s ease-in-out infinite alternate;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* --- ANIMATION STYLES --- */
+#win-animation {
+    position: absolute;
+    top: 45%; /* Moved up */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+}
+#win-animation.play-animation {
+    animation: win-grow 0.5s ease-out forwards;
+}
+#win-animation img {
+    width: 40vw; /* Made smaller */
+    max-width: 450px; /* Made smaller */
+}
+
+#prize-popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5rem;
+    font-weight: bold;
+    color: #ffc107;
+    text-shadow: 3px 3px 0px #c87500, 5px 5px 10px rgba(0,0,0,0.5);
+    z-index: 101;
+    pointer-events: none;
+}
+#prize-popup.show {
+    animation: float-up 2s ease-out forwards;
+}
+
+#coin-rain-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 99;
+    pointer-events: none; /* This makes the layer click-through */
+}
+.coin {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: url('gambaranimasi/dollar.png') no-repeat center center;
+    background-size: contain;
+    animation-name: coin-fall;
+    animation-timing-function: linear;
+}
+
+/* --- New Header/Menu Styles --- */
+header {
+    width: 100%;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.4); /* Gold divider */
+}
+nav {
+    display: flex;
+    gap: 15px;
+    justify-content: center; /* Center the buttons */
+}
+.menu-button {
+    background-color: #ffc107;
+    border: none;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.menu-button:hover {
+    background-color: #ffdd77;
+}
+
+/* --- New Modal Styles --- */
+#modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8); /* Darker overlay */
+    z-index: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal {
+    background: #1a1a1a; /* Dark background */
+    color: #fff; /* White text for contrast */
+    padding: 30px;
+    border-radius: 15px;
+    min-width: 400px;
+    text-align: center;
+    border: 3px solid #ffd700; /* Gold border */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4); /* Gold glow */
+}
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+/* --- Spin Wheel Styles --- */
+.wheel-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+}
+.wheel-pointer {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    width: 50px;
+}
+.wheel-pointer img {
+    width: 100%;
+    filter: drop-shadow(2px 2px 2px #222);
+}
+.wheel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.wheel img {
+    width: 100%;
+    transition: transform 5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.bet-info {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 1rem;
+    text-shadow: 1px 1px 2px #000;
+    background-color: rgba(0,0,0,0.7);
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid #ffc107;
+}
+
+.free-spins-info {
+    color: #00ff88;
+    font-weight: bold;
+    font-size: 1rem;
+    text-shadow: 1px 1px 2px #000;
+    background-color: rgba(0,0,0,0.7);
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid #00ff88;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+/* --- Spin Wheel Styles --- */
+#wheel-modal h2 {
+    color: #ffd700;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 5px rgba(255,215,0,0.5);
+}
+
+#spin-the-wheel-button {
+    background: linear-gradient(135deg, #ffd700, #ffc107);
+    color: #222;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: 2px solid #ffed4e;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#spin-the-wheel-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    filter: brightness(1.1);
+}
+#spin-the-wheel-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+#spin-the-wheel-button:disabled {
+    background: #555;
+    border-color: #666;
+    color: #888;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* --- Profile Modal Styles --- */
+#profile-modal h2 {
+    color: #ffd700;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 5px rgba(255,215,0,0.5);
+}
+
+#profile-modal .form-group label {
+    color: #ccc;
+    font-weight: bold;
+}
+
+#profile-modal .form-group input {
+    background-color: #333;
+    border: 1px solid #666;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+#profile-modal .form-group input:focus {
+    outline: none;
+    border-color: #ffd700;
+}
+
+#profile-modal #profile-score {
+    font-weight: bold;
+    color: #ffc107;
+    font-size: 1.5rem;
+}
+
+#save-profile-button {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #ffd700, #ffc107);
+    color: #222;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #ffed4e;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#save-profile-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    filter: brightness(1.1);
+}
+
+#save-profile-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+} 

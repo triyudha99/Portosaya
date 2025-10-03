@@ -1,0 +1,153 @@
+=== Malefic Gun === attack
+Attack Range Increase | +40 Physical Attack | +20% Attack Speed | Unique Passive - Armor Buster: Increase Physical Penetration by 30%. | Unique Passive - Malefic Energy: Increases Basic Attack range by 12%. When hitting a target, gains 10% Movement Speed for 0.5 seconds.
+
+=== Great Dragon Spear === attack
+CD Reduction & Crit | +70 Physical Attack | +10% Cooldown Reduction | +20% Crit Chance | Unique Passive - Supreme Warrior: After casting an Ultimate, increase Movement Speed by 30% for 7.5 seconds. This effect has a 15 seconds cooldown.
+
+=== Sea Halberd === attack
+Healing Reduction | +80 Physical Attack | +20% Attack Speed | Unique Passive - Lifebane: Dealing damage to a target will reduce the Shield and HP Regen effects on them to 60% of normal for 3 seconds. | Unique Passive - Punish: Increase damage by 8% against enemy heroes with higher extra HP.
+
+=== Rose Gold Meteor === attack
+Low-HP Shield | +40 Physical Attack | +20% Attack Speed | +10% Lifesteal | Unique Passive - Dragon Scale: Every 1% Lifesteal increases Hybrid Defense by 1, up to 50 (effect is halved for non-Fighter heroes). | Unique Passive - Lifeline: When taking damage that reduces HP below 30%, gains a 770(+70*Hero Level) shield and 50% Movement Speed for 3 seconds. 60s cooldown.
+
+=== Hunter Strike === attack
+Brief Speed-Up | +80 Physical Attack | +10% Cooldown Reduction | Unique Attribute: +15 Physical Penetration | Unique Passive - Retribution: Dealing damage to the same enemy 5x in a row grants 50% Movement Speed for 3 seconds (8s cooldown).
+
+=== Blade of Despair === attack
+Highest Physical Attack | +160 Physical Attack | +5% Movement Speed | Unique Passive - Despair: Dealing damage to enemies below 50% HP increases Physical Attack by 25% for 2 seconds.
+
+=== Blade of the Heptaseas === attack
+Best for Assassins | +70 Physical Attack | +250 HP | Unique Attribute: +15 Physical Penetration | Unique Passive - Ambush: After 5s without taking or dealing damage, next Basic Attack deals extra damage and slows target.
+
+=== Windtalker === attack
+Splash Damage | +35% Attack Speed | +20% Crit Chance | +20 Movement Speed | Unique Passive - Typhoon: Basic Attacks periodically hit up to 3 enemies with Magic Damage (can Crit).
+
+=== Endless Battle === attack
+Enhanced Basic Attacks | +60 Physical Attack | +250 HP | +10% Cooldown Reduction | +5% Movement Speed | +5 Mana Regen | Unique Passive - Divine Justice: After casting a skill, next Basic Attack deals extra True Damage and heals HP.
+
+=== Berserker's Fury === attack
+Crit Chance & Damage | +65 Physical Attack | +25% Crit Chance | Unique Attribute: +40% Crit Damage | Unique Passive - Doom: Critical strikes grant +5% Physical Attack for 2 seconds.
+
+=== Haas' Claws === attack
+Lifesteal | +40 Physical Attack | +15% Attack Speed | +20% Crit Chance | Unique Attribute: +20% Lifesteal | Unique Passive - Frenzy: Crits grant +20% Attack Speed for 2 seconds.
+
+=== Malefic Roar === attack
+High Physical Penetration | +60 Physical Attack | Unique Passive - Armor Buster: Increase Physical Penetration by 30%. | Unique Passive - Breaker: Gains extra Penetration based on enemy’s Physical Defense.
+
+=== Winter Crown === attack === magic
+Temporary Invincibility | +45 Adaptive Attack | +400 HP | +5% Cooldown Reduction | Unique Active - Frozen: Becomes untargetable and immune to damage for 2s (100s cooldown).
+
+=== Fleeting Time === attack === magic
+Ultimate CD Reduction | +30 Adaptive Attack | +600 HP | +15% Cooldown Reduction | Unique Passive - Timestream: Hero kills or assists reduce Ultimate cooldown by 30%.
+
+=== Sky Piercer === attack
+Best for Finishers | +60 Adaptive Attack | +15 Movement Speed | Unique Passive - Lethality: Executes enemies below 4% HP and increases threshold based on Lethality stacks.
+
+=== War Axe === attack
+Continuous Damage Boost | +35 Physical Attack | +400 HP | +10% Cooldown Reduction | +12% Spell Vamp | Unique Passive - Fighting Spirit: Attacks grant bonus Physical Attack and extra True Damage at full stacks.
+
+=== Wind of Nature === attack
+Physical Damage Immunity | +30 Physical Attack | +20% Attack Speed | +10% Lifesteal | Unique Active - Wind Chant: Immune to Physical Damage for 2s (duration halved for non-Marksmen).
+
+=== Golden Staff === attack
+Enhance Attack Effects | +55 Physical Attack | +15% Attack Speed | Unique Passive - Swift: Each 1% Crit Chance becomes 1% Attack Speed. | Unique Passive - Endless Strike: Non-Crit attacks increase next attack’s speed and trigger effects extra times.
+
+=== Corrosion Scythe === attack
+One-Hit Slow | +30 Physical Attack | +30% Attack Speed | +5% Movement Speed | Unique Passive - Corrosive: Basic Attacks deal extra damage and slow. | Unique Passive - Impulse: Grants extra Attack Speed for 3 seconds (stackable).
+
+=== Demon Hunter Sword === attack
+Tank Killer | +35 Physical Attack | +20% Attack Speed | +8% Lifesteal | Unique Passive - Engulf: Basic Attacks deal 8% of target's current HP. | Unique Passive - Devour: Grants Lifesteal on hit.
+
+=== Blood Wings === magic
+Speed Boost Shield | +90 Magic Power | Unique Passive - Guard: Gains regenerating shield that boosts Movement Speed while active and on break.
+
+=== Ice Queen Wand === magic
+Slow on Skill Hit | +75 Magic Power | +10% Spell Vamp | +300 HP | +7% Movement Speed | Unique Passive - Ice Bound: Skills slow enemies for 2s (stackable).
+
+=== Concentrated Energy === magic
+Continuous Damage Boost | +70 Magic Power | +400 HP | Unique Attribute: +20% Hybrid Lifesteal | Unique Passive - Recharge: Stackable Magic Power and bonus Magic Damage when full stacks reached.
+
+=== Holy Crystal === magic
+Max Magic Power | +185 Magic Power | Unique Passive - Mystery: Gains 21%-35% extra Magic Power (scales with level).
+
+=== Divine Glaive === magic
+Magic Penetration | +65 Magic Power | +40% Magic Penetration | Unique Passive - Spellbreaker: Gains more Penetration based on enemy’s Magic Defense.
+
+=== Clock of Destiny === magic
+For Magic Tanks | +45 Magic Power | +400 HP | +400 Mana | +10% Cooldown Reduction | Unique Passive - Destiny: Dealing damage increases Hybrid Defense (stackable). | Unique Passive - Gift: Heals and regenerates mana when HP or Mana drops below 50% (60s cooldown).
+
+=== Oracle === defense
+Enhanced Regen | +850 HP | +20 Physical Defense | +20 Magic Defense | +10% Cooldown Reduction | Unique Passive - Bless: Increases healing and shield effects by 30%.
+
+=== Guardian Helmet === defense
+Constant HP Regen | +1800 HP | +20 HP Regen | Unique Passive - Recovery: Regenerates HP continuously (reduced briefly after taking damage).
+
+=== Blade Armor === defense
+Damage Reflection | +70 Physical Defense | +20% Crit Damage Reduction | Unique Passive - Bladed Armor: Reflects damage and slows attacker.
+
+=== Cursed Helmet === defense
+Survivability & Lane Clearing | +1200 HP | +20 Magic Defense | Unique Passive - Burning Soul: Deals Magic Damage per second to nearby enemies based on total HP (bonus damage vs. minions/creeps). | Unique Passive - Curse: Reduces target’s Hybrid Defense when damaged.
+
+=== Thunder Belt === defense
+Damage for Tanks | +600 HP | +15 Physical Defense | +15 Magic Defense | +20 Movement Speed | Unique Passive - Thunderbolt: Every 4s, next Basic Attack deals True Damage and slows enemies. Hitting heroes increases Hybrid Defense (reduced effect on Marksmen & Mages).
+
+=== queens Wings === defense
+Low-HP Retaliation | +750 HP | +30 Adaptive Attack | +10% Cooldown Reduction | +10% Spell Vamp | Unique Passive - Demonize: When HP <40%, gain 30% Damage Reduction and -2s skill cooldown (60s cooldown). | Unique Passive - Defiance: For every 1% HP lost, increase damage by 0.25% (max 15%).
+
+=== Immortality === defense
+Self-Resurrection | +850 HP | +15 Physical Defense | Unique Passive - Immortal: Resurrects 2.5s after death with 16% HP and shield (scales with hero level). 210s cooldown.
+
+=== Dominance Ice === defense
+Healing & Attack Speed Reduction | +55 Physical Defense | +250 HP | +5% Movement Speed | Unique Passive - Arctic Cold: Reduces attacker’s Attack Speed to 80% for 1s after being damaged. | Unique Passive - Lifebane: Reduces Shield & HP Regen of attacker to 60% for 1s.
+
+=== Athena's Shield === defense
+Resist Burst Magic Damage | +900 HP | +48 Magic Defense | +2 HP Regen | Unique Passive - Shield: When taking Magic Damage, gain 25% Magic Damage Reduction for 3s (refreshes after 5s out of combat).
+
+=== Antique Cuirass === defense
+Physical Attack Reduction | +920 HP | +40 Physical Defense | +4 HP Regen | Unique Passive - Deter: When hit by skill, reduce attacker's Physical Damage by 6% (stackable up to 3 times).
+
+=== Radiant Armor === defense
+Magic Damage Reduction | +950 HP | +40 Magic Defense | +12 HP Regen | Unique Passive - Holy Blessing: Taking Magic Damage grants +5 (+1 * level) Magic Defense for 5s (up to 6 stacks).
+
+=== Demon Shoes === movement
+Quick Mana Regen | +40 Movement Speed | +10 Mana Regen | Unique Passive - Mysticism: Killing/assisting Minions restores 4% Mana.
+
+=== Rapid Boots === movement
+Movement Speed | +65 Movement Speed | +35% Slow Reduction | +12 HP Regen | Unique Passive - Side Effect: Lose 25 MS for 5s when taking or dealing damage.
+
+=== Swift Boots === movement
+Attack Speed | +40 Movement Speed | +15% Attack Speed
+
+=== Arcane Boots === movement
+Magic Penetration | +40 Movement Speed | +10 Magic Penetration
+
+=== Magic Shoes === movement
+CD Reduction | +40 Movement Speed | +10% Cooldown Reduction
+
+=== Tough Boots === movement
+CC Duration Reduction | +40 Movement Speed | +18 Magic Defense | Unique Passive - Fortitude: Reduce CC/Slow duration by 25%.
+
+=== Warrior Boots === movement
+Stackable Physical Defense | +40 Movement Speed | +18 Physical Defense | Unique Passive - Valor: Gain 4 Physical Defense for 3s when taking Physical Damage (stackable up to 20).
+
+=== Flame Retribution === jungle
+Battle Spell Buff | Unique Active: Retribution deals 100 True Damage to heroes, steals 58–100 Physical/Magic Power (scales with level) for 4s. Upgraded after 5 total kills/assists.
+
+=== Ice Retribution === jungle
+Battle Spell Buff | Unique Active: Retribution deals 100 True Damage to heroes, steals 72–100 Movement Speed (scales with level) for 4s. Upgraded after 5 total kills/assists.
+
+=== Bloody Retribution === jungle
+Battle Spell Buff | Unique Active: Retribution deals 100 True Damage to heroes, steals HP equal to 250 + 20% extra HP for 4s. Upgraded after 5 total kills/assists.
+
+=== Active - Conceal === roaming
+Roaming Blessing | Unique Active: Conceals nearby allies for 5s, grants 24%-60% Movement Speed (scales with Gold from Thriving). Dealing/taking damage cancels effect. Must gain 600 Gold from Thriving to activate (max 1500).
+
+=== Passive - Encourage === roaming
+Roaming Blessing | Unique Passive: Grants nearby allies +12–30 Physical Attack and Magic Power, and +15% Attack Speed (scales with Thriving Gold). Thriving condition same as above.
+
+=== Passive - Favor === roaming
+Roaming Blessing | Unique Passive: Every 15s, next healing/shield skill restores +240–600 HP to lowest HP ally within 5 units (cannot trigger on self-only skills). Thriving condition applies.
+
+=== Passive - Dire Hit === roaming
+Roaming Blessing | Unique Passive: Damaging enemy hero marks them for 3s. Allies deal bonus 7–18% Max HP damage to marked target (split between Physical/Magic). 15s cooldown. Thriving condition applies.
+

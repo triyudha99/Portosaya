@@ -1,0 +1,2 @@
+npm start : frontend>reactapp
+npx nodemon server.js backend

@@ -1,0 +1,74 @@
+=== Thrill ===
++16 Adaptive Attack
+
+=== Swift ===
++10% Attack Speed
+
+=== Vitality ===
++225 Max HP
+
+=== Rupture ===
++5 Adaptive Penetration | Memberikan Physical Penetration jika Physical Attack lebih tinggi dari Magic Power | Jika sebaliknya, memberikan Magic Penetration
+
+=== Inspire ===
++5% Cooldown Reduction | Meningkatkan Pemulihan Mana
+
+=== Firmness ===
++8 Physical Defense | +8 Magical Defense
+
+=== Agility ===
++4% Movement Speed
+
+=== Fatal ===
++5% Critical Chance | +5% Critical Damage
+
+=== Wilderness Blessing ===
++10% Movement Speed saat berada di Jungle dan Sungai | Bonus berkurang setengah saat melawan Hero musuh, Lord, atau Turtle
+
+=== Seasoned Hunter ===
++15% Damage ke Lord dan Turtle | Hanya setengah efek terhadap Creep biasa | Tidak mempengaruhi Retribution
+
+=== Master Assassin ===
++7% Damage tambahan ke Hero yang sendirian di sekitar
+
+=== Festival of Blood ===
++6% Spell Vamp | Mendapat 0.5% tambahan Spell Vamp per Kill atau Assist | Maksimal 120 stack
+
+=== Pull Yourself Together ===
+-12% Cooldown untuk Battle Spell & Equipment Aktif | Setiap Kill atau Assist memberikan -1% tambahan cooldown hingga maksimal 8 stack
+
+=== Weapon Master ===
++8% peningkatan bonus Physical Attack & Magic Power dari Equipment, Emblem, dan Skill
+
+=== Bargain Hunter ===
+Membeli Equipment hanya 95% dari harga normal
+
+=== Tenacity ===
+Saat HP <50%, pengurangan damage meningkat 5%
+
+=== Impure Rage ===
+Memberikan +4% Max HP target sebagai Adaptive Damage saat skill mengenai | Memulihkan 2% Mana (1% HP jika hero tidak pakai mana) | Tambahan hingga 120 damage ke non-hero | Cooldown: 5 detik
+
+=== Quantum Charge ===
+Basic Attack memberi +30% Movement Speed selama 1.5 detik | Memulihkan 75–180 HP (skala level) | Cooldown: 10 detik
+
+=== War Cry ===
+Setelah 3 serangan terpisah (basic attack atau skill) ke hero, semua damage meningkat 8% selama 6 detik | Serangan ganda dihitung 1 kali | Cooldown: 6 detik
+
+=== Killing Spree ===
+Ketika memberikan damage ke hero dengan HP <30%, memulihkan 15% HP hilang dan +20% Movement Speed | Cooldown reset jika berhasil eliminasi hero | Durasi: 3 detik | Cooldown: 30 detik
+
+=== Concussive Blast ===
+Setelah Basic Attack, memberikan 100 + 7% Total HP sebagai Magic Damage ke sekitar | Cooldown: 15 detik
+
+=== Lethal Ignition ===
+Jika dalam 5 detik memberikan damage >7% dari Max HP musuh sebanyak 3 kali, membakar musuh dengan 162–750 Adaptive Damage (skala level) | Cooldown: 15 detik
+
+=== Brave Smite ===
+Setiap skill yang mengenai hero musuh memulihkan 5% Max HP | Cooldown: 6 detik
+
+=== Focusing Mark ===
+Setelah memberikan damage ke hero lawan, rekan tim memberikan +6% damage tambahan dan +10% Movement Speed | Durasi: 3 detik | Cooldown: 4 detik
+
+=== Weakness Finder ===
+Basic Attack memberikan 50% Slow dan -30% Attack Speed ke musuh | Durasi: 1 detik | Cooldown: 10 detik | Basic Attack mengurangi cooldown hingga 3 detik

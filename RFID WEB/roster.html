@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roster Jadwal Mata Kuliah</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <h2 class="mb-4">Roster Jadwal Mata Kuliah</h2>
+    <form id="jadwalForm" class="row g-3 mb-4">
+      <div class="col-md-3">
+        <label class="form-label">Jurusan</label>
+        <input type="text" class="form-control" id="jurusan" required placeholder="Contoh: TEKNIK MESIN">
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Semester</label>
+        <input type="number" class="form-control" id="semester" min="1" max="14" required placeholder="Contoh: 1">
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Hari</label>
+        <select class="form-control" id="hari" required>
+          <option value="">Pilih Hari</option>
+          <option>SENIN</option>
+          <option>SELASA</option>
+          <option>RABU</option>
+          <option>KAMIS</option>
+          <option>JUMAT</option>
+          <option>SABTU</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <label class="form-label">Mata Kuliah</label>
+        <input type="text" class="form-control" id="matkul" required placeholder="Contoh: MATEMATIKA">
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Jam</label>
+        <input type="text" class="form-control" id="jam" required placeholder="Contoh: 08:00-10:00">
+      </div>
+      <div class="col-md-12 d-flex justify-content-end">
+        <button type="submit" class="btn btn-success" id="jadwalFormBtn">Simpan</button>
+      </div>
+    </form>
+    <div class="mb-4">
+      <form id="searchForm" class="row g-2 align-items-center">
+        <div class="col-auto">
+          <input type="text" class="form-control" id="searchJurusan" placeholder="Cari Jurusan">
+        </div>
+        <div class="col-auto">
+          <input type="number" class="form-control" id="searchSemester" min="1" max="14" placeholder="Cari Semester">
+        </div>
+        <div class="col-auto">
+          <input type="text" class="form-control" id="searchHari" placeholder="Cari Hari">
+        </div>
+        <div class="col-auto">
+          <input type="text" class="form-control" id="searchMatkul" placeholder="Cari Mata Kuliah">
+        </div>
+        <div class="col-auto">
+          <button type="submit" class="btn btn-primary">Cari</button>
+          <button type="button" class="btn btn-secondary" id="resetSearch">Reset</button>
+        </div>
+      </form>
+    </div>
+    <div id="tabelStruktur"></div>
+    <a href="dashboard.html" class="btn btn-secondary mt-3">Kembali ke Dashboard</a>
+  </div>
+  <script>
+    let editId = null;
+    let allJadwal = [];
+    async function loadJadwal(query = {}) {
+      let url = '/api/jadwal';
+      if (Object.keys(query).length > 0) {
+        const params = new URLSearchParams(query).toString();
+        url += '?' + params;
+      }
+      const res = await fetch(url);
+      const data = await res.json();
+      allJadwal = data;
+      renderStructuredTable(data);
+    }
+    loadJadwal();
+
+    function renderStructuredTable(data) {
+      // Group by jurusan, semester, hari
+      const jurusanMap = {};
+      data.forEach(item => {
+        if (!jurusanMap[item.jurusan]) jurusanMap[item.jurusan] = {};
+        if (!jurusanMap[item.jurusan][item.semester]) jurusanMap[item.jurusan][item.semester] = {};
+        if (!jurusanMap[item.jurusan][item.semester][item.hari]) jurusanMap[item.jurusan][item.semester][item.hari] = [];
+        jurusanMap[item.jurusan][item.semester][item.hari].push(item);
+      });
+      let html = '';
+      Object.keys(jurusanMap).forEach(jurusan => {
+        html += `<div class="mb-4"><div class="text-center fw-bold bg-danger-subtle p-2 mb-2" style="border:1px solid #faa;">JURUSAN ${jurusan.toUpperCase()}</div>`;
+        Object.keys(jurusanMap[jurusan]).sort((a,b)=>a-b).forEach(semester => {
+          html += `<div class="mb-3"><div class="text-center fw-bold bg-danger-subtle p-2 mb-2" style="border:1px solid #faa;">SEMESTER ${semester}</div><div class="d-flex flex-wrap gap-4">`;
+          Object.keys(jurusanMap[jurusan][semester]).forEach(hari => {
+            html += `<div><div class="text-center fw-bold bg-danger-subtle p-2" style="border:1px solid #faa;">${hari}</div><table class="table table-bordered text-center" style="min-width:260px"><thead><tr><th>MATA KULIAH</th><th>JAM</th><th>Aksi</th></tr></thead><tbody>`;
+            jurusanMap[jurusan][semester][hari].forEach(item => {
+              html += `<tr><td>${item.matkul}</td><td>${item.jam}</td><td><button class='btn btn-warning btn-sm edit-btn' data-id='${item._id}'>Edit</button> <button class='btn btn-danger btn-sm delete-btn' data-id='${item._id}'>Hapus</button></td></tr>`;
+            });
+            html += `</tbody></table></div>`;
+          });
+          html += `</div></div>`;
+        });
+        html += `</div>`;
+      });
+      document.getElementById('tabelStruktur').innerHTML = html || '<div class="text-center">Tidak ada data</div>';
+    }
+
+    // Search form
+    document.getElementById('searchForm').onsubmit = function(e) {
+      e.preventDefault();
+      const jurusan = document.getElementById('searchJurusan').value.trim();
+      const semester = document.getElementById('searchSemester').value.trim();
+      const hari = document.getElementById('searchHari').value.trim();
+      const matkul = document.getElementById('searchMatkul').value.trim();
+      // Hanya kirim field yang terisi
+      const query = {};
+      if (jurusan) query.jurusan = jurusan;
+      if (semester) query.semester = semester;
+      if (hari) query.hari = hari;
+      if (matkul) query.matkul = matkul;
+      loadJadwal(query);
+    };
+    document.getElementById('resetSearch').onclick = function() {
+      document.getElementById('searchForm').reset();
+      loadJadwal();
+    };
+
+    // Delegasi event edit/hapus pada tabel struktur
+    document.getElementById('tabelStruktur').onclick = async function(e) {
+      if (e.target.classList.contains('delete-btn')) {
+        const id = e.target.dataset.id;
+        if (confirm('Yakin hapus data ini?')) {
+          await fetch(`/api/jadwal/${id}`, { method: 'DELETE' });
+          loadJadwal();
+        }
+      }
+      if (e.target.classList.contains('edit-btn')) {
+        const id = e.target.dataset.id;
+        const item = allJadwal.find(x => x._id === id);
+        if (item) {
+          document.getElementById('jurusan').value = item.jurusan;
+          document.getElementById('semester').value = item.semester;
+          document.getElementById('hari').value = item.hari;
+          document.getElementById('matkul').value = item.matkul;
+          document.getElementById('jam').value = item.jam;
+          editId = id;
+          document.getElementById('jadwalForm').scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('jadwalFormBtn').textContent = 'Update';
+        }
+      }
+    };
+
+    // Submit form: tambah atau update
+    document.getElementById('jadwalForm').onsubmit = async function(e) {
+      e.preventDefault();
+      const jurusan = document.getElementById('jurusan').value.trim();
+      const semester = document.getElementById('semester').value.trim();
+      const hari = document.getElementById('hari').value.trim();
+      const matkul = document.getElementById('matkul').value.trim();
+      const jam = document.getElementById('jam').value.trim();
+      if (!jurusan || !semester || !hari || !matkul || !jam) return;
+      if (editId) {
+        await fetch(`/api/jadwal/${editId}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ jurusan, semester, hari, matkul, jam })
+        });
+        editId = null;
+        document.getElementById('jadwalFormBtn').textContent = 'Simpan';
+      } else {
+        await fetch('/api/jadwal', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ jurusan, semester, hari, matkul, jam })
+        });
+      }
+      document.getElementById('jadwalForm').reset();
+      loadJadwal();
+    };
+  </script>
+</body>
+</html>

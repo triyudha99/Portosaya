@@ -1,0 +1,44 @@
+{
+  "name": "data-lengkap-indonesia",
+  "version": "1.0.0",
+  "description": "Aplikasi untuk menggunakan Data Wilayah Indonesia Terlengkap & Terbaru",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test.js",
+    "web": "node app.js",
+    "web:dev": "node --watch app.js",
+    "contoh": "node contoh-sederhana.js",
+    "install-deps": "npm install indonesia-nodejs express@4.18.2"
+  },
+  "keywords": [
+    "indonesia",
+    "wilayah",
+    "provinsi",
+    "kabupaten",
+    "kecamatan",
+    "desa",
+    "nodejs",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "indonesia-nodejs": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dhank77/indonesia-nodejs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dhank77/indonesia-nodejs/issues"
+  },
+  "homepage": "https://github.com/dhank77/indonesia-nodejs#readme"
+}

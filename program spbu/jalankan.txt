@@ -1,0 +1,3 @@
+python download_telegram_photos.py
+python main.py
+python app.py
